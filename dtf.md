@@ -1,1 +1,1 @@
-![](blob:http://imgur.com/ea413a6d-4aa6-41d3-ac64-9892be3ec1ea)
+![](//i.imgur.com/rWRHyUT.png)
