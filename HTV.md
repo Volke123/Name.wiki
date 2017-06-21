@@ -1,1 +1,1 @@
-![](http://theonyxpath.com/wp-content/uploads/2013/06/HunterVigilLogo.png)
+![](http://images.nobleknight.com/resize.aspx?filename=huntervigillogo.gif&width=300&height=150&nowm=true)![]
