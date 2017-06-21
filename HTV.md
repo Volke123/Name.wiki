@@ -1,0 +1,1 @@
+![](https://vignette2.wikia.nocookie.net/whitewolf/images/1/1f/HunterVigilLogo.png/revision/latest?cb=20090501232601)
