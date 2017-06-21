@@ -1,12 +1,1 @@
-![](https://photos.google.com/search/_tra_/photo/AF1QipPBG0naokXmvqvap9AnWFWRFE0MVQaBBG-MsXju)
-
-
-
-
-
-
-
-
-
-
-
+![](http://theonyxpath.com/wp-content/uploads/2013/06/HunterVigilLogo.png)
